@@ -1,0 +1,14 @@
+3C081234 // lui t0,0x1234
+35085678 // ori t0,t0,0x5678
+310900FF // andi t1,t0,0x00FF
+200AFFFF // addi t2,zero,-1
+000A5903 // sra t3,t2,4
+000A6102 // srl t4,t2,4
+00096A00 // sll t5,t1,8
+00097000 // sll t6,t1,0
+01097827 // nor t7,t0,t1
+0109C026 // xor t8,t0,t1
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

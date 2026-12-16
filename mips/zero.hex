@@ -1,0 +1,14 @@
+20080001 // addi t0,zero,1
+20000005 // addi zero,zero,5
+01080020 // add zero,t0,t0
+3C00FFFF // lui zero,0xFFFF
+3400FFFF // ori zero,zero,0xFFFF
+000807C0 // sll zero,t0,31
+20090400 // addi t1,zero,0x400
+AD280000 // sw t0,0(t1)
+8D200000 // lw zero,0(t1)
+200A0002 // addi t2,zero,2
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

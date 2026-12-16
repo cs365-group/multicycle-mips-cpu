@@ -1,0 +1,19 @@
+3C08FFFF // lui t0,0xFFFF
+3508FFFF // ori t0,t0,0xFFFF
+21090001 // addi t1,t0,1
+00085022 // sub t2,zero,t0
+0100582A // slt t3,t0,zero
+0008602A // slt t4,zero,t0
+00086FC0 // sll t5,t0,31
+000877C2 // srl t6,t0,31
+00087FC3 // sra t7,t0,31
+012A0020 // add zero,t1,t2
+20100404 // addi s0,zero,0x404
+AE09FFFC // sw t1,-4(s0)
+AE0A0000 // sw t2,0(s0)
+8E11FFFC // lw s1,-4(s0)
+8E120000 // lw s2,0(s0)
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

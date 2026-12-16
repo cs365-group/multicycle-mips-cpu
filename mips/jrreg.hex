@@ -1,0 +1,9 @@
+20080010 // addi t0,zero,16
+01000008 // jr t0
+20090063 // addi t1,zero,99 (skipped)
+200A0063 // addi t2,zero,99 (skipped)
+20090007 // addi t1,zero,7
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

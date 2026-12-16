@@ -1,0 +1,8 @@
+20080001 // addi t0,zero,1
+00000000 // sll zero,zero,0 (nop)
+FFFFFFFF // unknown opcode, treated as nop
+20090002 // addi t1,zero,2
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

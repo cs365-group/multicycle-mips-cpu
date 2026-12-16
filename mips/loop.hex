@@ -1,0 +1,13 @@
+20080000 // addi t0,zero,0  # sum
+20090001 // addi t1,zero,1  # i
+200A000B // addi t2,zero,11 # limit
+01094020 // loop: add t0,t0,t1
+21290001 // addi t1,t1,1
+152AFFFD // bne t1,t2,loop
+200B0400 // addi t3,zero,0x400
+AD680000 // sw t0,0(t3)
+8D6C0000 // lw t4,0(t3)
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

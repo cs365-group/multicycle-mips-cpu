@@ -1,0 +1,12 @@
+20080005 // addi t0,zero,5
+0C000005 // jal sub
+20090007 // addi t1,zero,7
+08000007 // j end
+200A0063 // addi t2,zero,99 # skipped
+21080001 // sub: addi t0,t0,1
+03E00008 // jr ra
+200B0008 // end: addi t3,zero,8
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

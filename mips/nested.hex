@@ -1,0 +1,16 @@
+20080000 // addi t0,zero,0
+0C000004 // jal sub1
+2009000A // addi t1,zero,10
+0800000B // j end
+21080001 // sub1: addi t0,t0,1
+03E08020 // add s0,ra,zero  # save return address
+0C000009 // jal sub2
+02000008 // jr s0
+1000FFFF // filler
+2108000A // sub2: addi t0,t0,10
+03E00008 // jr ra
+200A0014 // end: addi t2,zero,20
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

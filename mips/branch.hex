@@ -1,0 +1,17 @@
+20080001 // addi t0,zero,1
+20090002 // addi t1,zero,2
+11090003 // beq t0,t1,L1  # not taken
+200A000A // addi t2,zero,10
+11080001 // beq t0,t0,L1  # taken
+200B0063 // addi t3,zero,99 # skipped
+200B0014 // L1: addi t3,zero,20
+15090001 // bne t0,t1,L2  # taken
+200C0063 // addi t4,zero,99 # skipped
+200C001E // L2: addi t4,zero,30
+15080001 // bne t0,t0,L3  # not taken
+200D0028 // addi t5,zero,40
+200E0032 // L3: addi t6,zero,50
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000

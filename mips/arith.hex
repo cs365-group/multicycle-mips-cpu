@@ -1,0 +1,27 @@
+2008000A // addi t0,zero,10
+20090003 // addi t1,zero,3
+01095020 // add t2,t0,t1
+01095822 // sub t3,t0,t1
+01096024 // and t4,t0,t1
+01096825 // or t5,t0,t1
+0128702A // slt t6,t1,t0
+0109782A // slt t7,t0,t1
+2010FFFF // addi s0,zero,-1
+0200882A // slt s1,s0,zero
+00099100 // sll s2,t1,4
+00129882 // srl s3,s2,2
+20140400 // addi s4,zero,0x400
+AE8A0000 // sw t2,0(s4)
+AE8B0004 // sw t3,4(s4)
+AE8C0008 // sw t4,8(s4)
+AE8D000C // sw t5,12(s4)
+AE8E0010 // sw t6,16(s4)
+AE8F0014 // sw t7,20(s4)
+AE900018 // sw s0,24(s4)
+AE91001C // sw s1,28(s4)
+AE920020 // sw s2,32(s4)
+AE930024 // sw s3,36(s4)
+1000FFFF // beq zero,zero,-1 (halt)
+
+@03FF
+00000000
